@@ -1,0 +1,60 @@
+{
+    "program": {
+        "name": "Математика — НИУ ВШЭ",
+        "description": "Очная четырёхлетняя бакалаврская программа факультета математики. В учебном плане представлены анализ на многообразиях, дифференциальные уравнения, механика и другие разделы фундаментальной математики. Уже с первого курса студент сам составляет себе индивдуальный учебный план.",
+        "url": "https://math.hse.ru/?ysclid=mwz2cu7e5y948893458"
+    },
+    "people": [
+        {
+            "role": "Студент",
+            "name": "Табаков Артём Владимирович",
+            "description": "Группа БМТ-255, факультет математики НИУ ВШЭ",
+            "email": "arvltabakov@edu.hse.ru",
+            "photo": "images/Gusein-zade.jpg",
+            "links": [
+                {
+                    "text": "Контрольная работа № 1",
+                    "url": "https://artemtabakov1998-glitch.github.io/topology/"
+                },
+                {
+                    "text": "Контрольная работа № 2",
+                    "url": "index.html"
+                }
+            ]
+        },
+        {
+            "role": "Академический руководитель",
+            "name": "Побережный Владимир Андреевич",
+            "description": "Доцент факультета математики",
+            "email": "vpoberezhny@hse.ru",
+            "photo": "images/poberezhniy.jpeg",
+            "links": [
+                {
+                    "text": "Страница на сайте ВШЭ",
+                    "url": "https://www.hse.ru/org/persons/14341232"
+                },
+                {
+                    "text": "Источник фотографии",
+                    "url": "https://www.hse.ru/org/persons/14341232/?ysclid=mwz1w5kwuu387188796"
+                }
+            ]
+        },
+        {
+            "role": "Менеджер программы",
+            "name": "Корпусова Юлия Викторовна",
+            "description": "Начальник отдела сопровождения учебного процесса",
+            "email": "ykorpusova@hse.ru",
+            "photo": "https://www.hse.ru/pubs/share/thumb/955928112:c380x380%2B0%2B0:r190x190!",
+            "links": [
+                {
+                    "text": "Страница на сайте ВШЭ",
+                    "url": "https://www.hse.ru/org/persons/955456745"
+                },
+                {
+                    "text": "Источник фотографии",
+                    "url": "https://www.hse.ru/ba/math/study_office"
+                }
+            ]
+        }
+    ]
+}

@@ -21,8 +21,8 @@ function calculate() {
         const M = document.getElementById('m').valueAsNumber;
         const answer = solve(A, H, R, M);
         const yesNo = value => value ? 'да' : 'нет';
-        output.value = 'Объём куба: ' + answer.cube.toFixed(2) + ' см³\n'
-            + 'Объём цилиндра: ' + answer.cylinder.toFixed(2) + ' см³\n'
+        output.value = 'Объём куба: ' + answer.cube + ' см³\n'
+            + 'Объём цилиндра: ' + answer.cylinder + ' см³\n'
             + 'Заполнить первую: ' + yesNo(answer.first) + '\n'
             + 'Заполнить вторую: ' + yesNo(answer.second) + '\n'
             + 'Заполнить обе одновременно: ' + yesNo(answer.both);

@@ -1,52 +1,49 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<title>Формы</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отзыв — Топология</title>
+    <link rel="stylesheet" href="style.css">
+    
 </head>
 <body id="top">
-<h2>Меню</h2>
-<ul>
-<li><a href="index.html">Главная</a></li>
-<li><a href="info.html">Основные понятия</a></li>
-<li><a href="gallery.html">Картинки</a></li>
-<li><a href="table.html">Таблица</a></li>
-<li><a href="materials.html">Материалы</a></li>
-<li><a href="form.html" class="active">Формы</a></li>
-<li><a href="passport.html">Паспорт</a></li>
-<li><a href="DOM.html">Считывание из DOM</a></li>
-<li><a href="task.html">Задача</a></li>
-<li><a href="info.html#homeomorphism">Гомеоморфизм</a></li>
-<li><a href="https://www.hse.ru/" target="_blank">Сайт ВШЭ</a></li>
-</ul>
-<a href="index.html"><img src="klein.png" width="60" alt="На главную"></a>
-
-<hr>
-<h1>Формы</h1>
-<h2>Контактные данные</h2>
-<form action="https://httpbin.org/get" method="get" target="_blank">
-<p><label>Фамилия: <input type="text" name="surname" value="Табаков" required></label></p>
-<p><label>Имя: <input type="text" name="first_name" value="Артём" required></label></p>
-<p><label>Группа: <input type="text" name="study_group" value="БМТ 255" required></label></p>
-<p><label>Телефон: <input type="tel" name="phone" placeholder="+7..." required></label></p>
-<p><label>Электронная почта: <input type="email" name="email" placeholder="student@example.com" required></label></p>
-<p><label>Дата отправки: <input type="date" name="sent_date" value="2026-10-14" required></label></p>
-<input type="submit" value="Отправить">
-</form>
-<h2>Запись на кружок по топологии</h2>
-<form action="https://httpbin.org/get" method="get" target="_blank">
-<p><label>Имя участника: <input type="text" name="participant" value="Артём" required></label></p>
-<p><label>Количество занятий: <input type="number" name="lesson_count" min="1" max="20" value="4" required></label></p>
-<p>Формат: <label><input type="radio" name="format" value="online" checked>Онлайн</label> <label><input type="radio" name="format" value="offline">Очно</label></p>
-<p>Темы: <label><input type="checkbox" name="topics" value="surfaces" checked>Поверхности</label> <label><input type="checkbox" name="topics" value="quotients">Факторпространства</label></p>
-<p><label>Первое занятие: <input type="date" name="first_lesson" value="2026-10-21" required></label></p>
-<p><label>Учебный пароль: <input type="password" name="demo_password" value="topology-demo" required></label></p>
-<input type="hidden" name="club" value="topology">
-<p><input type="submit" value="Отправить заявку"></p>
-</form>
-<p>Учебная отправка данных. Используйте тестовый пароль.</p>
-<p><a href="#top">К началу</a></p>
-
+    <header>
+        <nav>
+            <a href="index.html" class="logo" aria-label="На главную"><img src="images/torus.svg" alt="Тор — на главную"></a>
+        <a href="index.html">Главная</a>
+        <a href="info.html">Основные понятия</a>
+        <a href="surfaces.html">Поверхности</a>
+        <a href="about.html">Об авторе</a>
+        <a href="form.html" class="active" aria-current="page">Отзыв</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Отзыв о материалах сайта</h1>
+        <p class="anchors"><a href="#section1">Раздел 1. Форма</a> · <a href="#section2">Раздел 2. Отправка</a></p>
+        <section id="section1">
+            <h2>Оцените учебные материалы</h2>
+            <form action="https://httpbin.org/get" method="get">
+                <label for="topic">Какая тема заинтересовала?</label>
+                <input type="text" id="topic" name="topology_topic" value="Гомеоморфизмы" required>
+                <label for="rating">Оценка материалов (1–5)</label>
+                <input type="number" id="rating" name="materials_rating" min="1" max="5" value="5" required>
+                <fieldset>
+                    <legend>Уровень подготовки</legend>
+                    <label class="radio"><input type="radio" name="math_level" value="beginner" checked required> Начальный</label>
+                    <label class="radio"><input type="radio" name="math_level" value="advanced"> Продвинутый</label>
+                </fieldset>
+                <label for="comment">Комментарий</label>
+                <textarea id="comment" name="materials_comment" rows="4" required>Хочу узнать больше о поверхностях.</textarea>
+                <button type="submit">Отправить отзыв</button>
+            </form>
+        </section>
+        <section id="section2">
+            <h2>Как отправляется отзыв</h2>
+            <p>Форма отправляет значения на учебный сервис httpbin.org методом GET. Сервис показывает полученные параметры; отзывы не сохраняются в базе данных сайта. Не вводите личные данные.</p>
+        </section>
+        <p><a href="#top">К началу страницы</a></p>
+    </main>
+    <footer>Учебный сайт по топологии. Контрольная работа № 2.</footer>
 </body>
 </html>

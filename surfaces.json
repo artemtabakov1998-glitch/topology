@@ -1,0 +1,66 @@
+[
+    {
+        "name": "Сфера",
+        "image": "images/sphere.svg",
+        "description": "Замкнутая поверхность без ручек.",
+        "orientable": "Да",
+        "boundary": 0,
+        "euler": 2
+    },
+    {
+        "name": "Тор",
+        "image": "images/torus.svg",
+        "description": "Замкнутая поверхность с одной ручкой.",
+        "orientable": "Да",
+        "boundary": 0,
+        "euler": 0
+    },
+    {
+        "name": "Диск",
+        "image": "images/disk.svg",
+        "description": "Замкнутый круг с граничной окружностью.",
+        "orientable": "Да",
+        "boundary": 1,
+        "euler": 1
+    },
+    {
+        "name": "Кольцо",
+        "image": "images/annulus.svg",
+        "description": "Область между двумя концентрическими окружностями вместе с границами.",
+        "orientable": "Да",
+        "boundary": 2,
+        "euler": 0
+    },
+    {
+        "name": "Цилиндр",
+        "image": "images/cylinder.svg",
+        "description": "Боковая поверхность конечного цилиндра вместе с двумя граничными окружностями.",
+        "orientable": "Да",
+        "boundary": 2,
+        "euler": 0
+    },
+    {
+        "name": "Лента Мёбиуса",
+        "image": "images/mobius.svg",
+        "description": "Поверхность, полученная склейкой противоположных сторон прямоугольника с переворотом.",
+        "orientable": "Нет",
+        "boundary": 1,
+        "euler": 0
+    },
+    {
+        "name": "Бутылка Клейна",
+        "image": "images/klein.svg",
+        "description": "Замкнутая неориентируемая поверхность; на рисунке — схема склейки квадрата.",
+        "orientable": "Нет",
+        "boundary": 0,
+        "euler": 0
+    },
+    {
+        "name": "Проективная плоскость",
+        "image": "images/projective.svg",
+        "description": "Замкнутая неориентируемая поверхность; получается отождествлением антиподальных точек края диска. На схеме — эквивалентная склейка квадрата.",
+        "orientable": "Нет",
+        "boundary": 0,
+        "euler": 1
+    }
+]

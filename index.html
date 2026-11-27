@@ -1,36 +1,42 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<title>Главная</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная — Топология</title>
+    <link rel="stylesheet" href="style.css">
+    
 </head>
 <body id="top">
-<h2>Меню</h2>
-<ul>
-<li><a href="index.html" class="active">Главная</a></li>
-<li><a href="info.html">Основные понятия</a></li>
-<li><a href="gallery.html">Картинки</a></li>
-<li><a href="table.html">Таблица</a></li>
-<li><a href="materials.html">Материалы</a></li>
-<li><a href="form.html">Формы</a></li>
-<li><a href="passport.html">Паспорт</a></li>
-<li><a href="DOM.html">Считывание из DOM</a></li>
-<li><a href="task.html">Задача</a></li>
-<li><a href="info.html#homeomorphism">Гомеоморфизм</a></li>
-<li><a href="https://www.hse.ru/" target="_blank">Сайт ВШЭ</a></li>
-</ul>
-<a href="index.html"><img src="klein.png" width="60" alt="На главную"></a>
-
-<hr>
-
-<h1>Учебный сайт по топологии</h1>
-<p>Этот сайт посвящён основным понятиям топологии:
-топологическим пространствам, гомеоморфизмам
-и примерам поверхностей.</p>
-<p>Здесь представлены учебные материалы,
-иллюстрации, таблица свойств поверхностей
-и интерактивные задания.</p>
-
+    <header>
+        <nav>
+            <a href="index.html" class="logo" aria-label="На главную"><img src="images/torus.svg" alt="Тор — на главную"></a>
+        <a href="index.html" class="active" aria-current="page">Главная</a>
+        <a href="info.html">Основные понятия</a>
+        <a href="surfaces.html">Поверхности</a>
+        <a href="about.html">Об авторе</a>
+        <a href="form.html">Отзыв</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Топология</h1>
+        <p>Топология изучает свойства пространств, сохраняющиеся при непрерывных деформациях.</p>
+        <p class="anchors"><a href="#section1">Раздел 1. О сайте</a> · <a href="#section2">Раздел 2. Поверхности</a></p>
+        <section id="section1">
+            <h2>О сайте</h2>
+            <p>Здесь собраны основные понятия топологии и примеры двумерных многообразий. Можно познакомиться с их свойствами и оставить отзыв о материалах.</p>
+            <p>Начать изучение можно со страницы <a href="info.html">«Основные понятия»</a>.</p>
+        </section>
+        <section id="section2">
+            <h2>Примеры поверхностей</h2>
+            <figure>
+                <img class="illustration" src="images/torus.svg" alt="Схематическое изображение тора">
+                <figcaption>Тор — замкнутая ориентируемая поверхность с одной ручкой.</figcaption>
+            </figure>
+            <p>Другие примеры и их свойства приведены в <a href="surfaces.html">каталоге поверхностей</a>.</p>
+        </section>
+        <p><a href="#top">К началу страницы</a></p>
+    </main>
+    <footer>Учебный сайт по топологии. Контрольная работа № 2.</footer>
 </body>
 </html>
